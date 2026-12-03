@@ -28,6 +28,7 @@ const siteData = [
   { category: 'learn', name: 'Exercism', url: 'https://exercism.org', desc: '编程练习平台，AI辅助导师提供代码反馈', icon: 'exercise' },
   { category: 'learn', name: 'LeetCode', url: 'https://leetcode.com', desc: '算法刷题平台，面试准备必备', icon: 'leetcode' },
   { category: 'learn', name: 'HackerRank', url: 'https://hackerrank.com', desc: '编程技能评估平台，覆盖多语言多领域', icon: 'hackerrank' },
+  { category: 'learn', name: 'BotsTest', url: 'https://botstest.com/', desc: '浏览机器人学习路线，按任务查找具身智能模型、数据集及评测基准', icon: 'book' },
   { category: 'util', name: 'Cloudflare', url: 'https://cloudflare.com', desc: 'CDN网络加速与安全防护，DDoS防护免费版可用', icon: 'cloud' },
   { category: 'util', name: 'Vercel', url: 'https://vercel.com', desc: '前端部署平台，Next.js官方托管服务', icon: 'vercel' },
   { category: 'util', name: 'Netlify', url: 'https://netlify.com', desc: '静态网站托管与自动化部署平台', icon: 'netlify' },
